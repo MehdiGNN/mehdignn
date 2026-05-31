@@ -1,16 +1,80 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MehdiGNN/mehdignn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mehdi is here ! 👋
 
-Here are some ideas to get you started:
+### Python • C# • Frontend • AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning, building, and improving one project at a time.
+
+</div>
+
+---
+
+## About Me
+
+```yaml
+Name: Mehdi
+Work: Remote
+Learning:
+  - Artificial Intelligence
+  - Python
+  - C#
+  - Frontend Development
+
+Interests:
+  - Trucks & Trailers
+  - Racing Games
+  - Story Games
+  - Indie Games
+```
+
+---
+
+## Skills Progress
+
+```text
+C#           ███████████░░░░░░░░ 55%
+
+Python       █████████░░░░░░░░░░ 44%
+
+HTML/CSS/JS  ██████░░░░░░░░░░░░░ 32%
+
+AI           █░░░░░░░░░░░░░░░░░░ 03%
+```
+
+---
+
+## Currently Working On
+
+- 🤖 Learning AI fundamentals
+- 🐍 Improving Python skills
+- 🌐 Exploring modern frontend development
+- ⚡ Building fun projects
+
+---
+
+## Hobbies
+
+🚚 Trucks & Trailers
+
+🏁 Racing Simulators
+
+🎮 Story-Driven Games
+
+🕹️ Indie Games
+
+---
+
+## GitHub Stats
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,vscode,git" />
+</p>
+
+---
+
+<div align="center">
+
+*"Still learning. Still building."*
+
+</div>
